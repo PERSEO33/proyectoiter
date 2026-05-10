@@ -1,0 +1,36 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Boxred" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/premium_green</item>
+        <item name="android:windowBackground">@color/premium_bg</item>
+        <item name="colorSurface">@color/premium_surface</item>
+    </style>
+
+    <style name="Theme.Boxred" parent="Base.Theme.Boxred" />
+
+    <!-- Style for Pill Buttons (Premium Style) -->
+    <style name="PillButton" parent="Widget.Material3.Button">
+        <item name="shapeAppearanceOverlay">@style/PillShape</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="PillShape">
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- Style for Premium Cards -->
+    <style name="PremiumCard" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">20dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="android:backgroundTint">@color/premium_surface</item>
+    </style>
+
+    <!-- Dialog Style -->
+    <style name="RoundedCornersDialog" parent="Theme.Material3.DayNight.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+</resources>
